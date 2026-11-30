@@ -141,7 +141,7 @@ Moderator tools to directly control players, their gear and movement.
 | `/trip <player>` | Trips a player, knocking them down. |
 | `/pos <player>` | Displays the world position of a player. Moderator-only. |
 | `/tag <player> [name\|status]` | Toggles nametag and status bar visibility for a player. |
-| `/modifier <player> <modifier> <value>` | Sets a player [modifier]() to the given value. |
+| `/modifier <player> <modifier> <value>` | Sets a player [modifier](https://github.com/ElDous1/SFD.Scripting.CommandsPlusPlus-test/blob/master/Modifierslist.md) to the given value. |
 | `/spawn <id>` | Spawns an [object](https://notrustybot.github.io/SFD-Tiles/) with the given ID at your position. |
 | `/burn <player>` | Toggles whether a player is burning. |
 | `/copy <from> <to>` | Copies one player's profile onto another player. |
