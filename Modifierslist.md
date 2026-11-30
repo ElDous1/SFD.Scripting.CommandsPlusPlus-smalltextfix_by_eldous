@@ -1,4 +1,4 @@
-Do note a few of them have special values. [see below the list](MeleeStunImmunity) to see which ones are "special".
+Do note a few of them have special values. See below the list to see which ones are "special".
 
 | In-game Name | Description | Value |
 | --- | --- | --- |
